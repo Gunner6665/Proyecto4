@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia Web: Adobe Spry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <main class="card">
+    <h1>Spry: La Solución de Datos de Adobe (Historia)</h1>
+
+    <p>
+      **Spry** fue una librería de JavaScript creada por Adobe (Dreamweaver) que se popularizó
+      para **cargar datos externos** (como XML o JSON) y **enlazar** esos datos a la vista HTML sin tener
+      que escribir mucho código JavaScript, un concepto llamado **data binding**.
+    </p>
+
+    <h2>Cómo Funcionaba Spry (Conceptos Clave)</h2>
+    <p>
+      Para traer datos, Spry usaba objetos como <code>Spry.Data.XMLDataSet</code> o <code>Spry.Data.JSONDataSet</code>.
+      Para mostrarlos, inyectaba datos en el HTML usando atributos especiales (prefijados con <code>spry:</code>) en el código HTML:
+    </p>
+
+    <ul>
+      <li>**Región (`spry:region`):** Marcaba la sección HTML que Spry debía controlar.</li>
+      <li>**Repetición (`spry:repeat`):** Indicaba qué elemento HTML (normalmente un `<li>` o `<tr>`) debía clonarse por cada ítem en el conjunto de datos.</li>
+      <li>**Placeholder (`{campo}`):** Usaba llaves para indicar dónde inyectar el valor de una columna del dato (ej. <code>{nombre}</code>).</li>
+    </ul>
+
+    <h3>Ejemplo de Código (No Funcional Hoy)</h3>
+    <pre>
+&lt;!-- Esto define la región de datos --&gt;
+&lt;div spry:region="dsProductos"&gt;
+  &lt;h2&gt;Productos disponibles&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;!-- Esto se repite por cada producto en el dataset --&gt;
+    &lt;li spry:repeat="dsProductos"&gt;{nombre} - ₡{precio}&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+    </pre>
+
+    <h2>¿Por Qué Ya No Se Usa Spry?</h2>
+    <p>
+      Spry era una herramienta muy útil, pero hoy en día es obsoleta. La web ha evolucionado y los navegadores tienen
+      **capacidades nativas** más potentes, estandarizadas y no requieren librerías externas para estas tareas.
+      La solución moderna es usar JavaScript puro (Vanilla JS) para todas estas funciones.
+    </p>
+  </main>
+</body>
+</html>

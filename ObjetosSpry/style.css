@@ -1,0 +1,70 @@
+:root { 
+  --pri:#0ea5e9; 
+  --bg:#f8fafc; 
+  --card:#ffffff; 
+  --text:#0f172a; 
+  --code-bg:#f1f5f9; 
+  --code-border:#e2e8f0;
+}
+* { box-sizing: border-box; }
+body { 
+  margin:0; 
+  font-family: system-ui, sans-serif; 
+  background:var(--bg); 
+  color:var(--text); 
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+.card { 
+  max-width: 800px; 
+  margin: 3rem auto; 
+  background: var(--card); 
+  padding: 1.5rem 2.5rem; 
+  border-radius: 12px; 
+  box-shadow: 0 10px 20px rgba(2,8,23,.08); 
+}
+h1 { margin-top:0; color: var(--pri); border-bottom: 2px solid var(--code-border); padding-bottom: .5rem; }
+h2 { margin-top: 2rem; }
+
+/* Estilos para el contenido de código */
+code { 
+  background: var(--code-bg); 
+  padding: .2rem .4rem; 
+  border-radius: 4px; 
+  font-weight: 500;
+  color: #c026d3; /* Color púrpura para código inline */
+}
+pre { 
+  background: #0b1220; 
+  color:#e2e8f0; 
+  padding:1.5rem; 
+  border-radius:8px; 
+  overflow:auto; 
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Estilos específicos para la demo "Vanilla" */
+button { 
+  padding: .6rem 1rem; 
+  border: 1px solid #e2e8f0; 
+  border-radius: 8px; 
+  background: #fff; 
+  cursor: pointer; 
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+button:hover{ filter: brightness(.95); background: #f1f5f9;}
+button:disabled { 
+  opacity: 0.5; 
+  cursor: not-allowed;
+}
+
+ul {
+  list-style: square;
+  padding-left: 25px;
+  margin-top: 1rem;
+}
+li {
+  margin: .4rem 0;
+}

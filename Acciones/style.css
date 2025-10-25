@@ -1,0 +1,93 @@
+/* --- Estilos Base (Tus estilos originales) --- */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 2rem 1rem;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center; /* Alinea los elementos en la fila */
+}
+
+button {
+  padding: .6rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+#box {
+  width: 180px;
+  height: 120px;
+  background: #e2f2ff;
+  border: 2px dashed #60a5fa;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-weight: 500;
+  color: #1e40af;
+}
+
+/* Cuando la caja recibe foco (via Tab) */
+#box:focus {
+  outline: 3px solid #2563eb;
+  background: #dbeafe;
+}
+
+input {
+  padding: .6rem .8rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+pre {
+  background: #0b1220;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow: auto;
+  min-height: 150px; /* Le damos altura mínima */
+  max-height: 300px; /* Y altura máxima */
+}
+
+/* --- Estilos Estructurales (Añadidos) --- */
+.card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(2, 8, 23, .08);
+}
+
+h1 { color: #0ea5e9; } /* Color de acento */
+
+.categoria-evento {
+  margin-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1.5rem;
+}
+
+.categoria-evento h2 {
+  margin-top: 0;
+}
+
+.categoria-evento p {
+  color: #475569;
+  max-width: 650px; /* Límite de línea para legibilidad */
+}
